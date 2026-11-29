@@ -20,3 +20,9 @@ The React and Vite frontend calls a Laravel REST API. Laravel handles financial 
 I built and maintain Mizaneytek as a full-stack product, covering financial workflows, the API, responsive interfaces, localization and deployment.
 
 This repository documents the product. The application source is proprietary.
+
+## Screenshots
+
+<img src="assets/showcase/desktop.jpg" alt="Public personal finance overview on desktop" width="720">
+
+<img src="assets/showcase/mobile.jpg" alt="Public personal finance overview at a mobile width" width="250">
