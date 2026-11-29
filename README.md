@@ -26,3 +26,11 @@ This repository documents the product. The application source is proprietary.
 <img src="assets/showcase/desktop.jpg" alt="Public personal finance overview on desktop" width="720">
 
 <img src="assets/showcase/mobile.jpg" alt="Public personal finance overview at a mobile width" width="250">
+
+## In-app example
+
+The figures in these examples are fictional.
+
+<img src="assets/budgets.png" alt="Example budgets on desktop" width="720">
+
+<img src="assets/mobile.png" alt="Example multi-currency dashboard on mobile" width="250">
