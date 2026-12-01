@@ -24,20 +24,20 @@ This repository documents the product. The application source is proprietary.
 > Screenshots come from a local run with fictional demo data (invented user, accounts and amounts).
 
 ## Landing
-<p align="center"><img src="assets/screens/landing-desktop.webp" width="88%" alt="Landing page on desktop"></p>
+<p align="center"><img src="assets/screens/miz-landing-desktop.webp" width="88%" alt="Landing page on desktop"></p>
 
 ## Inside the app
-<p align="center"><img src="assets/screens/dashboard-desktop.webp" width="88%" alt="Dashboard with totals by currency and accounts"></p>
-<p align="center"><img src="assets/screens/budgets-desktop.webp" width="88%" alt="Budgets with progress, used and remaining amounts"></p>
-<p align="center"><img src="assets/screens/reports-desktop.webp" width="88%" alt="Report with key metrics and trends"></p>
+<p align="center"><img src="assets/screens/miz-dashboard-desktop.webp" width="88%" alt="Dashboard with totals by currency and accounts"></p>
+<p align="center"><img src="assets/screens/miz-budgets-desktop.webp" width="88%" alt="Budgets with progress, used and remaining amounts"></p>
+<p align="center"><img src="assets/screens/miz-reports-desktop.webp" width="88%" alt="Report with key metrics and trends"></p>
 <p align="center">
-  <img src="assets/screens/dashboard-mobile.webp" width="30%" alt="Dashboard on mobile">
-  <img src="assets/screens/transactions-mobile.webp" width="30%" alt="Accounts and transactions on mobile">
-  <img src="assets/screens/budgets-mobile.webp" width="30%" alt="Budgets on mobile">
+  <img src="assets/screens/miz-dashboard-mobile.webp" width="30%" alt="Dashboard on mobile">
+  <img src="assets/screens/miz-transactions-mobile.webp" width="30%" alt="Accounts and transactions on mobile">
+  <img src="assets/screens/miz-budgets-mobile.webp" width="30%" alt="Budgets on mobile">
 </p>
 <p align="center">
-  <img src="assets/screens/forecast-mobile.webp" width="30%" alt="Forecast on mobile">
-  <img src="assets/screens/dashboard-ar-mobile.webp" width="30%" alt="Arabic interface, right-to-left">
-  <img src="assets/screens/dashboard-light-mobile.webp" width="30%" alt="Light theme on mobile">
+  <img src="assets/screens/miz-forecast-mobile.webp" width="30%" alt="Forecast on mobile">
+  <img src="assets/screens/miz-dashboard-ar-mobile.webp" width="30%" alt="Arabic interface, right-to-left">
+  <img src="assets/screens/miz-dashboard-light-mobile.webp" width="30%" alt="Light theme on mobile">
 </p>
 <sub>Multi-currency dashboard, budgets, forecasts, Arabic (RTL) and light/dark themes.</sub>
