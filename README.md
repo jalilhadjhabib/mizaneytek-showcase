@@ -28,9 +28,8 @@ This repository documents the product. The application source is proprietary.
 
 ## Inside the app
 <p align="center"><img src="assets/screens/dashboard-desktop.webp" width="88%" alt="Dashboard with totals by currency and accounts"></p>
-<p align="center">
-  <img src="assets/screens/budgets-desktop.webp" width="49%" alt="Budgets with progress, used and remaining amounts"> <img src="assets/screens/reports-desktop.webp" width="49%" alt="Report with key metrics and trends">
-</p>
+<p align="center"><img src="assets/screens/budgets-desktop.webp" width="88%" alt="Budgets with progress, used and remaining amounts"></p>
+<p align="center"><img src="assets/screens/reports-desktop.webp" width="88%" alt="Report with key metrics and trends"></p>
 <p align="center">
   <img src="assets/screens/dashboard-mobile.webp" width="30%" alt="Dashboard on mobile">
   <img src="assets/screens/transactions-mobile.webp" width="30%" alt="Accounts and transactions on mobile">
