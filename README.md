@@ -21,16 +21,24 @@ I built and maintain Mizaneytek as a full-stack product, covering financial work
 
 This repository documents the product. The application source is proprietary.
 
-## Screenshots
+> Screenshots come from a local run with fictional demo data (invented user, accounts and amounts).
 
-<img src="assets/showcase/desktop.jpg" alt="Public personal finance overview on desktop" width="720">
+## Landing
+<p align="center"><img src="assets/screens/landing-desktop.webp" width="88%" alt="Landing page on desktop"></p>
 
-<img src="assets/showcase/mobile.jpg" alt="Public personal finance overview at a mobile width" width="250">
-
-## In-app example
-
-The figures in these examples are fictional.
-
-<img src="assets/budgets.png" alt="Example budgets on desktop" width="720">
-
-<img src="assets/mobile.png" alt="Example multi-currency dashboard on mobile" width="250">
+## Inside the app
+<p align="center"><img src="assets/screens/budgets-desktop.webp" width="88%" alt="Budgets with OK, warning and exceeded states"></p>
+<p align="center">
+  <img src="assets/screens/dashboard-accounts-desktop.webp" width="49%" alt="Accounts grouped by currency with monthly income and expenses"> <img src="assets/screens/reports-desktop.webp" width="49%" alt="Report with key metrics and trends">
+</p>
+<p align="center">
+  <img src="assets/screens/dashboard-mobile.webp" width="30%" alt="Dashboard on mobile">
+  <img src="assets/screens/transactions-mobile.webp" width="30%" alt="Accounts and transactions on mobile">
+  <img src="assets/screens/budgets-mobile.webp" width="30%" alt="Budgets on mobile">
+</p>
+<p align="center">
+  <img src="assets/screens/forecast-mobile.webp" width="30%" alt="Forecast on mobile">
+  <img src="assets/screens/dashboard-ar-mobile.webp" width="30%" alt="Arabic interface, right-to-left">
+  <img src="assets/screens/dashboard-light-mobile.webp" width="30%" alt="Light theme on mobile">
+</p>
+<sub>Multi-currency dashboard, budgets, forecasts, Arabic (RTL) and light/dark themes.</sub>
