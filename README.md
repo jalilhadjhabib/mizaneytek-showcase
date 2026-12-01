@@ -27,9 +27,9 @@ This repository documents the product. The application source is proprietary.
 <p align="center"><img src="assets/screens/landing-desktop.webp" width="88%" alt="Landing page on desktop"></p>
 
 ## Inside the app
-<p align="center"><img src="assets/screens/budgets-desktop.webp" width="88%" alt="Budgets with OK, warning and exceeded states"></p>
+<p align="center"><img src="assets/screens/dashboard-desktop.webp" width="88%" alt="Dashboard with totals by currency and accounts"></p>
 <p align="center">
-  <img src="assets/screens/dashboard-accounts-desktop.webp" width="49%" alt="Accounts grouped by currency with monthly income and expenses"> <img src="assets/screens/reports-desktop.webp" width="49%" alt="Report with key metrics and trends">
+  <img src="assets/screens/budgets-desktop.webp" width="49%" alt="Budgets with progress, used and remaining amounts"> <img src="assets/screens/reports-desktop.webp" width="49%" alt="Report with key metrics and trends">
 </p>
 <p align="center">
   <img src="assets/screens/dashboard-mobile.webp" width="30%" alt="Dashboard on mobile">
